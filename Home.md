@@ -3,3 +3,8 @@
 ## Progress
 * app regristed
 * api selected ([AccuWauther](https://developer.accuweather.com/accuweather-locations-api/apis), [Google maps](https://developers.google.com/maps/), user's cities storing(self provided))
+##### update 2017/12/06
+* google maps API markers research found [markers](https://developers.google.com/maps/documentation/javascript/examples/icon-complex) and [owerlays](https://developers.google.com/maps/documentation/javascript/examples/overlay-simple)
+* accuweather API research 
+ * icons are not provide directly (must be scraped)
+ * made [iconscpraper](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/blob/master/iconscraper/iconscraper.py) and [icons](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/tree/master/iconscraper/icons) saved to repo
