@@ -8,3 +8,8 @@
 * accuweather API research 
   * icons are not provide directly (must be scraped)
   * made [iconscpraper](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/blob/master/iconscraper/iconscraper.py) and [icons](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/tree/master/iconscraper/icons) saved to repo
+
+##### update 2017/01/04
+* Obtanined AcuWeather API key
+* Obtained Google maps API key
+* Try some AcuWeather API methods and collect data.
