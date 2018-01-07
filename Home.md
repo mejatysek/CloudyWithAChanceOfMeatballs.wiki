@@ -13,3 +13,6 @@
 * Obtanined AcuWeather API key
 * Obtained Google maps API key
 * Try some AcuWeather API methods and collect data.
+
+##### update 2017/01/07
+* App developed
