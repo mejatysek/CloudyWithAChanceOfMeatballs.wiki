@@ -1,5 +1,11 @@
 # Welcome to the Cloudy with a chance of meatballs wiki!
 
+## Doc
+ * [Github](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/blob/master/README.md)
+
+## Deployment
+ * [via.mejty.cz](https://via.mejty.cz)
+
 ## Progress
 * app regristed
 * api selected ([AccuWauther](https://developer.accuweather.com/accuweather-locations-api/apis), [Google maps](https://developers.google.com/maps/), user's cities storing(self provided))
@@ -16,3 +22,8 @@
 
 ##### update 2017/01/07
 * App developed
+* App deployed at [via.mejty.cz](https://via.mejty.cz)
+
+##### update 2017/01/07
+ * Add api [swagger doc](https://app.swaggerhub.com/apis/CTU17/cloudy_with_a_chance_of_meatballs/1.0.0)
+ * Add [doc](https://github.com/mejatysek/CloudyWithAChanceOfMeatballs/blob/master/README.md)
